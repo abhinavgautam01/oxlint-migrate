@@ -10,13 +10,17 @@ exports[`cross-config-aliased-plugins > cross-config-aliased-plugins 1`] = `
     "env": {
       "builtin": true,
     },
+    "jsPlugins": [
+      "@eslint-react/eslint-plugin-dom",
+    ],
     "plugins": [],
+    "rules": {
+      "@eslint-react/dom/no-find-dom-node": "error",
+      "@eslint-react/dom/no-namespace": "warn",
+    },
   },
   "skipped": {
-    "js-plugins": [
-      "@eslint-react/dom/no-find-dom-node",
-      "@eslint-react/dom/no-namespace",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [],
     "type-aware": [],
@@ -66,13 +70,17 @@ exports[`cross-config-aliased-plugins --type-aware > cross-config-aliased-plugin
     "env": {
       "builtin": true,
     },
+    "jsPlugins": [
+      "@eslint-react/eslint-plugin-dom",
+    ],
     "plugins": [],
+    "rules": {
+      "@eslint-react/dom/no-find-dom-node": "error",
+      "@eslint-react/dom/no-namespace": "warn",
+    },
   },
   "skipped": {
-    "js-plugins": [
-      "@eslint-react/dom/no-find-dom-node",
-      "@eslint-react/dom/no-namespace",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [],
     "type-aware": [],
@@ -93,13 +101,17 @@ exports[`cross-config-aliased-plugins merge > cross-config-aliased-plugins--merg
     "env": {
       "builtin": true,
     },
+    "jsPlugins": [
+      "@eslint-react/eslint-plugin-dom",
+    ],
     "plugins": [],
+    "rules": {
+      "@eslint-react/dom/no-find-dom-node": "error",
+      "@eslint-react/dom/no-namespace": "warn",
+    },
   },
   "skipped": {
-    "js-plugins": [
-      "@eslint-react/dom/no-find-dom-node",
-      "@eslint-react/dom/no-namespace",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [],
     "type-aware": [],

@@ -39,8 +39,14 @@ const KEY_ORDER: (keyof OxlintConfig)[] = [
 const buildConfig = (
   configs: ESLint.Config[],
   oxlintConfig?: OxlintConfig,
-  options?: Options
+  rawOptions?: Options
 ): OxlintConfig => {
+  const options: Options = {
+    typeAware: true,
+    jsPlugins: true,
+    ...rawOptions,
+  };
+
   if (oxlintConfig === undefined) {
     // when upgrading and no configuration is found, we use the default configuration from oxlint
     if (options?.merge) {

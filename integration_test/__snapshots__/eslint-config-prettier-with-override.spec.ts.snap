@@ -10,16 +10,26 @@ exports[`eslint-config-prettier-with-override > eslint-config-prettier-with-over
     "env": {
       "builtin": true,
     },
+    "overrides": [
+      {
+        "files": [
+          "**/*.test.js",
+        ],
+        "jsPlugins": [
+          "@babel/eslint-plugin",
+        ],
+        "rules": {
+          "@babel/no-invalid-this": "error",
+        },
+      },
+    ],
     "plugins": [
       "unicorn",
     ],
     "rules": {},
   },
   "skipped": {
-    "js-plugins": [
-      "@babel/object-curly-spacing",
-      "@babel/no-invalid-this",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [],
     "type-aware": [],
@@ -78,16 +88,26 @@ exports[`eslint-config-prettier-with-override --type-aware > eslint-config-prett
     "env": {
       "builtin": true,
     },
+    "overrides": [
+      {
+        "files": [
+          "**/*.test.js",
+        ],
+        "jsPlugins": [
+          "@babel/eslint-plugin",
+        ],
+        "rules": {
+          "@babel/no-invalid-this": "error",
+        },
+      },
+    ],
     "plugins": [
       "unicorn",
     ],
     "rules": {},
   },
   "skipped": {
-    "js-plugins": [
-      "@babel/object-curly-spacing",
-      "@babel/no-invalid-this",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [],
     "type-aware": [],
@@ -108,16 +128,26 @@ exports[`eslint-config-prettier-with-override merge > eslint-config-prettier-wit
     "env": {
       "builtin": true,
     },
+    "overrides": [
+      {
+        "files": [
+          "**/*.test.js",
+        ],
+        "jsPlugins": [
+          "@babel/eslint-plugin",
+        ],
+        "rules": {
+          "@babel/no-invalid-this": "error",
+        },
+      },
+    ],
     "plugins": [
       "unicorn",
     ],
     "rules": {},
   },
   "skipped": {
-    "js-plugins": [
-      "@babel/object-curly-spacing",
-      "@babel/no-invalid-this",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [],
     "type-aware": [],

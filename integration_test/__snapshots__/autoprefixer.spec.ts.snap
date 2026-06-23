@@ -19,341 +19,13 @@ exports[`autoprefixer > autoprefixer 1`] = `
     "ignorePatterns": [
       "coverage",
     ],
-    "overrides": [
-      {
-        "files": [
-          "**/*.test.{js,jsx}",
-          "**/*.test.{ts,tsx}",
-        ],
-        "rules": {
-          "no-unused-expressions": "off",
-          "node/global-require": "off",
-        },
-      },
-      {
-        "files": [
-          "bin/autoprefixer",
-        ],
-        "rules": {
-          "node/global-require": "off",
-        },
-      },
-    ],
-    "plugins": [
-      "import",
-      "node",
-    ],
-    "rules": {
-      "accessor-pairs": [
-        "error",
-        {
-          "enforceForClassMembers": true,
-          "setWithoutGet": true,
-        },
-      ],
-      "array-callback-return": [
-        "error",
-        {
-          "allowImplicit": false,
-          "checkForEach": false,
-        },
-      ],
-      "block-scoped-var": "error",
-      "constructor-super": "error",
-      "curly": [
-        "error",
-        "multi-line",
-      ],
-      "default-case-last": "error",
-      "eqeqeq": [
-        "error",
-        "always",
-        {
-          "null": "ignore",
-        },
-      ],
-      "for-direction": "error",
-      "func-name-matching": "error",
-      "getter-return": "error",
-      "import/first": "error",
-      "import/no-absolute-path": [
-        "error",
-        {
-          "amd": false,
-          "commonjs": true,
-          "esmodule": true,
-        },
-      ],
-      "import/no-duplicates": "error",
-      "import/no-named-default": "error",
-      "import/no-webpack-loader-syntax": "error",
-      "new-cap": [
-        "error",
-        {
-          "capIsNew": false,
-          "newIsCap": true,
-          "properties": true,
-        },
-      ],
-      "no-array-constructor": "error",
-      "no-async-promise-executor": "error",
-      "no-caller": "error",
-      "no-case-declarations": "error",
-      "no-class-assign": "error",
-      "no-compare-neg-zero": "error",
-      "no-cond-assign": "error",
-      "no-const-assign": "error",
-      "no-constant-condition": [
-        "error",
-        {
-          "checkLoops": false,
-        },
-      ],
-      "no-control-regex": "error",
-      "no-debugger": "error",
-      "no-delete-var": "error",
-      "no-dupe-class-members": "error",
-      "no-dupe-else-if": "error",
-      "no-dupe-keys": "error",
-      "no-duplicate-case": "error",
-      "no-empty": [
-        "error",
-        {
-          "allowEmptyCatch": true,
-        },
-      ],
-      "no-empty-character-class": "error",
-      "no-empty-pattern": "error",
-      "no-eval": "error",
-      "no-ex-assign": "error",
-      "no-extend-native": "error",
-      "no-extra-bind": "error",
-      "no-extra-boolean-cast": "error",
-      "no-fallthrough": "error",
-      "no-func-assign": "error",
-      "no-global-assign": "error",
-      "no-implied-eval": "error",
-      "no-import-assign": "error",
-      "no-invalid-regexp": "error",
-      "no-irregular-whitespace": "error",
-      "no-iterator": "error",
-      "no-labels": [
-        "error",
-        {
-          "allowLoop": false,
-          "allowSwitch": false,
-        },
-      ],
-      "no-lone-blocks": "error",
-      "no-lonely-if": "error",
-      "no-loss-of-precision": "error",
-      "no-misleading-character-class": "error",
-      "no-multi-str": "error",
-      "no-nested-ternary": "error",
-      "no-new-func": "error",
-      "no-new-native-nonconstructor": "error",
-      "no-new-wrappers": "error",
-      "no-obj-calls": "error",
-      "no-object-constructor": "error",
-      "no-proto": "error",
-      "no-prototype-builtins": "error",
-      "no-redeclare": [
-        "error",
-        {
-          "builtinGlobals": false,
-        },
-      ],
-      "no-regex-spaces": "error",
-      "no-return-assign": [
-        "error",
-        "except-parens",
-      ],
-      "no-self-assign": [
-        "error",
-        {
-          "props": true,
-        },
-      ],
-      "no-self-compare": "error",
-      "no-sequences": "error",
-      "no-setter-return": "error",
-      "no-shadow": "error",
-      "no-shadow-restricted-names": "error",
-      "no-sparse-arrays": "error",
-      "no-template-curly-in-string": "error",
-      "no-this-before-super": "error",
-      "no-throw-literal": "error",
-      "no-unassigned-vars": "error",
-      "no-unexpected-multiline": "error",
-      "no-unmodified-loop-condition": "error",
-      "no-unneeded-ternary": [
-        "error",
-        {
-          "defaultAssignment": false,
-        },
-      ],
-      "no-unreachable": "error",
-      "no-unsafe-finally": "error",
-      "no-unsafe-negation": "error",
-      "no-unsafe-optional-chaining": "error",
-      "no-unused-expressions": [
-        "error",
-        {
-          "allowShortCircuit": true,
-          "allowTaggedTemplates": true,
-          "allowTernary": true,
-        },
-      ],
-      "no-unused-vars": [
-        "error",
-        {
-          "args": "after-used",
-          "vars": "all",
-        },
-      ],
-      "no-use-before-define": [
-        "error",
-        {
-          "classes": false,
-          "functions": false,
-          "variables": false,
-        },
-      ],
-      "no-useless-backreference": "error",
-      "no-useless-call": "error",
-      "no-useless-catch": "error",
-      "no-useless-computed-key": "error",
-      "no-useless-constructor": "error",
-      "no-useless-escape": "error",
-      "no-useless-rename": "error",
-      "no-useless-return": "error",
-      "no-var": "warn",
-      "no-void": "error",
-      "no-with": "error",
-      "node/global-require": "error",
-      "node/handle-callback-err": [
-        "error",
-        "^(err|error)$",
-      ],
-      "node/no-exports-assign": "error",
-      "node/no-new-require": "error",
-      "node/no-path-concat": "error",
-      "object-shorthand": "error",
-      "prefer-arrow-callback": "error",
-      "prefer-exponentiation-operator": "error",
-      "prefer-promise-reject-errors": "error",
-      "prefer-regex-literals": [
-        "error",
-        {
-          "disallowRedundantWrapping": true,
-        },
-      ],
-      "prefer-rest-params": "error",
-      "prefer-spread": "error",
-      "preserve-caught-error": "error",
-      "require-yield": "error",
-      "symbol-description": "error",
-      "use-isnan": [
-        "error",
-        {
-          "enforceForIndexOf": true,
-          "enforceForSwitchCase": true,
-        },
-      ],
-      "valid-typeof": [
-        "error",
-        {
-          "requireStringLiterals": true,
-        },
-      ],
-      "yoda": [
-        "error",
-        "never",
-      ],
-    },
-  },
-  "skipped": {
-    "js-plugins": [
-      "perfectionist/sort-variable-declarations",
-      "perfectionist/sort-intersection-types",
-      "perfectionist/sort-import-attributes",
-      "perfectionist/sort-export-attributes",
-      "perfectionist/sort-heritage-clauses",
-      "perfectionist/sort-array-includes",
-      "perfectionist/sort-named-imports",
-      "perfectionist/sort-named-exports",
-      "perfectionist/sort-object-types",
-      "perfectionist/sort-union-types",
-      "perfectionist/sort-switch-case",
-      "perfectionist/sort-decorators",
-      "perfectionist/sort-interfaces",
-      "perfectionist/sort-jsx-props",
-      "perfectionist/sort-classes",
-      "perfectionist/sort-exports",
-      "perfectionist/sort-objects",
-      "perfectionist/sort-enums",
-      "perfectionist/sort-sets",
-      "perfectionist/sort-maps",
-      "prefer-let/prefer-let",
-    ],
-    "not-implemented": [
-      "n/no-deprecated-api",
-      "n/no-extraneous-require",
-      "n/no-missing-require",
-      "n/no-unpublished-require",
-      "n/no-unsupported-features/es-builtins",
-      "n/no-unsupported-features/es-syntax",
-      "n/no-unsupported-features/node-builtins",
-      "n/process-exit-as-throw",
-      "no-unreachable-loop",
-      "one-var",
-    ],
-    "nursery": [
-      "import-x/export",
-      "no-undef",
-    ],
-    "type-aware": [],
-    "unsupported": [
-      "camelcase",
-      "dot-notation",
-      "no-dupe-args",
-      "no-invalid-this",
-      "no-octal",
-      "no-octal-escape",
-      "no-undef-init",
-    ],
-  },
-  "warnings": [
-    "ESLint import-sorting rules like \`sort-imports\` were not migrated because they conflict with Oxfmt's import sorting.
-Use Oxfmt's \`sortImports\` formatter option instead. It is based on \`eslint-plugin-perfectionist/sort-imports\`, is disabled by default, and will need to be enabled.
-https://oxc.rs/docs/guide/usage/formatter/sorting.html",
-  ],
-}
-`;
-
-exports[`autoprefixer --js-plugins > autoprefixer--js-plugins 1`] = `
-{
-  "config": {
-    "$schema": "./node_modules/oxlint/configuration_schema.json",
-    "categories": {
-      "correctness": "off",
-    },
-    "env": {
-      "builtin": true,
-      "es2024": true,
-      "node": true,
-    },
-    "globals": {
-      "document": "readonly",
-      "window": "readonly",
-    },
-    "ignorePatterns": [
-      "coverage",
-    ],
     "jsPlugins": [
       "eslint-plugin-perfectionist",
       "eslint-plugin-prefer-let",
     ],
+    "options": {
+      "typeAware": true,
+    },
     "overrides": [
       {
         "files": [
@@ -375,6 +47,7 @@ exports[`autoprefixer --js-plugins > autoprefixer--js-plugins 1`] = `
       },
     ],
     "plugins": [
+      "typescript",
       "import",
       "node",
     ],
@@ -734,6 +407,12 @@ exports[`autoprefixer --js-plugins > autoprefixer--js-plugins 1`] = `
       "preserve-caught-error": "error",
       "require-yield": "error",
       "symbol-description": "error",
+      "typescript/dot-notation": [
+        "error",
+        {
+          "allowKeywords": true,
+        },
+      ],
       "use-isnan": [
         "error",
         {
@@ -774,7 +453,6 @@ exports[`autoprefixer --js-plugins > autoprefixer--js-plugins 1`] = `
     "type-aware": [],
     "unsupported": [
       "camelcase",
-      "dot-notation",
       "no-dupe-args",
       "no-invalid-this",
       "no-octal",
@@ -790,7 +468,7 @@ https://oxc.rs/docs/guide/usage/formatter/sorting.html",
 }
 `;
 
-exports[`autoprefixer --type-aware > autoprefixer--type-aware 1`] = `
+exports[`autoprefixer --js-plugins > autoprefixer--js-plugins 1`] = `
 {
   "config": {
     "$schema": "./node_modules/oxlint/configuration_schema.json",
@@ -808,6 +486,10 @@ exports[`autoprefixer --type-aware > autoprefixer--type-aware 1`] = `
     },
     "ignorePatterns": [
       "coverage",
+    ],
+    "jsPlugins": [
+      "eslint-plugin-perfectionist",
+      "eslint-plugin-prefer-let",
     ],
     "options": {
       "typeAware": true,
@@ -1033,8 +715,154 @@ exports[`autoprefixer --type-aware > autoprefixer--type-aware 1`] = `
       "node/no-new-require": "error",
       "node/no-path-concat": "error",
       "object-shorthand": "error",
+      "perfectionist/sort-array-includes": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-classes": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-decorators": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-enums": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-export-attributes": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-exports": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-heritage-clauses": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-import-attributes": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-interfaces": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-intersection-types": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-jsx-props": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-maps": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-named-exports": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-named-imports": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-object-types": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-objects": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-sets": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-switch-case": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-union-types": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-variable-declarations": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
       "prefer-arrow-callback": "error",
       "prefer-exponentiation-operator": "error",
+      "prefer-let/prefer-let": [
+        "error",
+        {
+          "forceUpperCaseConst": true,
+        },
+      ],
       "prefer-promise-reject-errors": "error",
       "prefer-regex-literals": [
         "error",
@@ -1073,29 +901,475 @@ exports[`autoprefixer --type-aware > autoprefixer--type-aware 1`] = `
     },
   },
   "skipped": {
-    "js-plugins": [
-      "perfectionist/sort-variable-declarations",
-      "perfectionist/sort-intersection-types",
-      "perfectionist/sort-import-attributes",
-      "perfectionist/sort-export-attributes",
-      "perfectionist/sort-heritage-clauses",
-      "perfectionist/sort-array-includes",
-      "perfectionist/sort-named-imports",
-      "perfectionist/sort-named-exports",
-      "perfectionist/sort-object-types",
-      "perfectionist/sort-union-types",
-      "perfectionist/sort-switch-case",
-      "perfectionist/sort-decorators",
-      "perfectionist/sort-interfaces",
-      "perfectionist/sort-jsx-props",
-      "perfectionist/sort-classes",
-      "perfectionist/sort-exports",
-      "perfectionist/sort-objects",
-      "perfectionist/sort-enums",
-      "perfectionist/sort-sets",
-      "perfectionist/sort-maps",
-      "prefer-let/prefer-let",
+    "js-plugins": [],
+    "not-implemented": [
+      "n/no-deprecated-api",
+      "n/no-extraneous-require",
+      "n/no-missing-require",
+      "n/no-unpublished-require",
+      "n/no-unsupported-features/es-builtins",
+      "n/no-unsupported-features/es-syntax",
+      "n/no-unsupported-features/node-builtins",
+      "n/process-exit-as-throw",
+      "no-unreachable-loop",
+      "one-var",
     ],
+    "nursery": [
+      "import-x/export",
+      "no-undef",
+    ],
+    "type-aware": [],
+    "unsupported": [
+      "camelcase",
+      "no-dupe-args",
+      "no-invalid-this",
+      "no-octal",
+      "no-octal-escape",
+      "no-undef-init",
+    ],
+  },
+  "warnings": [
+    "ESLint import-sorting rules like \`sort-imports\` were not migrated because they conflict with Oxfmt's import sorting.
+Use Oxfmt's \`sortImports\` formatter option instead. It is based on \`eslint-plugin-perfectionist/sort-imports\`, is disabled by default, and will need to be enabled.
+https://oxc.rs/docs/guide/usage/formatter/sorting.html",
+  ],
+}
+`;
+
+exports[`autoprefixer --type-aware > autoprefixer--type-aware 1`] = `
+{
+  "config": {
+    "$schema": "./node_modules/oxlint/configuration_schema.json",
+    "categories": {
+      "correctness": "off",
+    },
+    "env": {
+      "builtin": true,
+      "es2024": true,
+      "node": true,
+    },
+    "globals": {
+      "document": "readonly",
+      "window": "readonly",
+    },
+    "ignorePatterns": [
+      "coverage",
+    ],
+    "jsPlugins": [
+      "eslint-plugin-perfectionist",
+      "eslint-plugin-prefer-let",
+    ],
+    "options": {
+      "typeAware": true,
+    },
+    "overrides": [
+      {
+        "files": [
+          "**/*.test.{js,jsx}",
+          "**/*.test.{ts,tsx}",
+        ],
+        "rules": {
+          "no-unused-expressions": "off",
+          "node/global-require": "off",
+        },
+      },
+      {
+        "files": [
+          "bin/autoprefixer",
+        ],
+        "rules": {
+          "node/global-require": "off",
+        },
+      },
+    ],
+    "plugins": [
+      "typescript",
+      "import",
+      "node",
+    ],
+    "rules": {
+      "accessor-pairs": [
+        "error",
+        {
+          "enforceForClassMembers": true,
+          "setWithoutGet": true,
+        },
+      ],
+      "array-callback-return": [
+        "error",
+        {
+          "allowImplicit": false,
+          "checkForEach": false,
+        },
+      ],
+      "block-scoped-var": "error",
+      "constructor-super": "error",
+      "curly": [
+        "error",
+        "multi-line",
+      ],
+      "default-case-last": "error",
+      "eqeqeq": [
+        "error",
+        "always",
+        {
+          "null": "ignore",
+        },
+      ],
+      "for-direction": "error",
+      "func-name-matching": "error",
+      "getter-return": "error",
+      "import/first": "error",
+      "import/no-absolute-path": [
+        "error",
+        {
+          "amd": false,
+          "commonjs": true,
+          "esmodule": true,
+        },
+      ],
+      "import/no-duplicates": "error",
+      "import/no-named-default": "error",
+      "import/no-webpack-loader-syntax": "error",
+      "new-cap": [
+        "error",
+        {
+          "capIsNew": false,
+          "newIsCap": true,
+          "properties": true,
+        },
+      ],
+      "no-array-constructor": "error",
+      "no-async-promise-executor": "error",
+      "no-caller": "error",
+      "no-case-declarations": "error",
+      "no-class-assign": "error",
+      "no-compare-neg-zero": "error",
+      "no-cond-assign": "error",
+      "no-const-assign": "error",
+      "no-constant-condition": [
+        "error",
+        {
+          "checkLoops": false,
+        },
+      ],
+      "no-control-regex": "error",
+      "no-debugger": "error",
+      "no-delete-var": "error",
+      "no-dupe-class-members": "error",
+      "no-dupe-else-if": "error",
+      "no-dupe-keys": "error",
+      "no-duplicate-case": "error",
+      "no-empty": [
+        "error",
+        {
+          "allowEmptyCatch": true,
+        },
+      ],
+      "no-empty-character-class": "error",
+      "no-empty-pattern": "error",
+      "no-eval": "error",
+      "no-ex-assign": "error",
+      "no-extend-native": "error",
+      "no-extra-bind": "error",
+      "no-extra-boolean-cast": "error",
+      "no-fallthrough": "error",
+      "no-func-assign": "error",
+      "no-global-assign": "error",
+      "no-implied-eval": "error",
+      "no-import-assign": "error",
+      "no-invalid-regexp": "error",
+      "no-irregular-whitespace": "error",
+      "no-iterator": "error",
+      "no-labels": [
+        "error",
+        {
+          "allowLoop": false,
+          "allowSwitch": false,
+        },
+      ],
+      "no-lone-blocks": "error",
+      "no-lonely-if": "error",
+      "no-loss-of-precision": "error",
+      "no-misleading-character-class": "error",
+      "no-multi-str": "error",
+      "no-nested-ternary": "error",
+      "no-new-func": "error",
+      "no-new-native-nonconstructor": "error",
+      "no-new-wrappers": "error",
+      "no-obj-calls": "error",
+      "no-object-constructor": "error",
+      "no-proto": "error",
+      "no-prototype-builtins": "error",
+      "no-redeclare": [
+        "error",
+        {
+          "builtinGlobals": false,
+        },
+      ],
+      "no-regex-spaces": "error",
+      "no-return-assign": [
+        "error",
+        "except-parens",
+      ],
+      "no-self-assign": [
+        "error",
+        {
+          "props": true,
+        },
+      ],
+      "no-self-compare": "error",
+      "no-sequences": "error",
+      "no-setter-return": "error",
+      "no-shadow": "error",
+      "no-shadow-restricted-names": "error",
+      "no-sparse-arrays": "error",
+      "no-template-curly-in-string": "error",
+      "no-this-before-super": "error",
+      "no-throw-literal": "error",
+      "no-unassigned-vars": "error",
+      "no-unexpected-multiline": "error",
+      "no-unmodified-loop-condition": "error",
+      "no-unneeded-ternary": [
+        "error",
+        {
+          "defaultAssignment": false,
+        },
+      ],
+      "no-unreachable": "error",
+      "no-unsafe-finally": "error",
+      "no-unsafe-negation": "error",
+      "no-unsafe-optional-chaining": "error",
+      "no-unused-expressions": [
+        "error",
+        {
+          "allowShortCircuit": true,
+          "allowTaggedTemplates": true,
+          "allowTernary": true,
+        },
+      ],
+      "no-unused-vars": [
+        "error",
+        {
+          "args": "after-used",
+          "vars": "all",
+        },
+      ],
+      "no-use-before-define": [
+        "error",
+        {
+          "classes": false,
+          "functions": false,
+          "variables": false,
+        },
+      ],
+      "no-useless-backreference": "error",
+      "no-useless-call": "error",
+      "no-useless-catch": "error",
+      "no-useless-computed-key": "error",
+      "no-useless-constructor": "error",
+      "no-useless-escape": "error",
+      "no-useless-rename": "error",
+      "no-useless-return": "error",
+      "no-var": "warn",
+      "no-void": "error",
+      "no-with": "error",
+      "node/global-require": "error",
+      "node/handle-callback-err": [
+        "error",
+        "^(err|error)$",
+      ],
+      "node/no-exports-assign": "error",
+      "node/no-new-require": "error",
+      "node/no-path-concat": "error",
+      "object-shorthand": "error",
+      "perfectionist/sort-array-includes": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-classes": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-decorators": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-enums": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-export-attributes": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-exports": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-heritage-clauses": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-import-attributes": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-interfaces": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-intersection-types": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-jsx-props": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-maps": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-named-exports": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-named-imports": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-object-types": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-objects": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-sets": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-switch-case": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-union-types": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-variable-declarations": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "prefer-arrow-callback": "error",
+      "prefer-exponentiation-operator": "error",
+      "prefer-let/prefer-let": [
+        "error",
+        {
+          "forceUpperCaseConst": true,
+        },
+      ],
+      "prefer-promise-reject-errors": "error",
+      "prefer-regex-literals": [
+        "error",
+        {
+          "disallowRedundantWrapping": true,
+        },
+      ],
+      "prefer-rest-params": "error",
+      "prefer-spread": "error",
+      "preserve-caught-error": "error",
+      "require-yield": "error",
+      "symbol-description": "error",
+      "typescript/dot-notation": [
+        "error",
+        {
+          "allowKeywords": true,
+        },
+      ],
+      "use-isnan": [
+        "error",
+        {
+          "enforceForIndexOf": true,
+          "enforceForSwitchCase": true,
+        },
+      ],
+      "valid-typeof": [
+        "error",
+        {
+          "requireStringLiterals": true,
+        },
+      ],
+      "yoda": [
+        "error",
+        "never",
+      ],
+    },
+  },
+  "skipped": {
+    "js-plugins": [],
     "not-implemented": [
       "n/no-deprecated-api",
       "n/no-extraneous-require",
@@ -1150,6 +1424,13 @@ exports[`autoprefixer merge > autoprefixer--merge 1`] = `
     "ignorePatterns": [
       "coverage",
     ],
+    "jsPlugins": [
+      "eslint-plugin-perfectionist",
+      "eslint-plugin-prefer-let",
+    ],
+    "options": {
+      "typeAware": true,
+    },
     "overrides": [
       {
         "files": [
@@ -1171,6 +1452,7 @@ exports[`autoprefixer merge > autoprefixer--merge 1`] = `
       },
     ],
     "plugins": [
+      "typescript",
       "import",
       "node",
     ],
@@ -1325,8 +1607,154 @@ exports[`autoprefixer merge > autoprefixer--merge 1`] = `
       "node/no-new-require": "error",
       "node/no-path-concat": "error",
       "object-shorthand": "error",
+      "perfectionist/sort-array-includes": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-classes": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-decorators": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-enums": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-export-attributes": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-exports": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-heritage-clauses": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-import-attributes": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-interfaces": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-intersection-types": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-jsx-props": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-maps": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-named-exports": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-named-imports": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-object-types": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-objects": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-sets": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-switch-case": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-union-types": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
+      "perfectionist/sort-variable-declarations": [
+        "warn",
+        {
+          "order": "asc",
+          "type": "alphabetical",
+        },
+      ],
       "prefer-arrow-callback": "error",
       "prefer-exponentiation-operator": "error",
+      "prefer-let/prefer-let": [
+        "error",
+        {
+          "forceUpperCaseConst": true,
+        },
+      ],
       "prefer-promise-reject-errors": "error",
       "prefer-regex-literals": [
         "error",
@@ -1338,6 +1766,12 @@ exports[`autoprefixer merge > autoprefixer--merge 1`] = `
       "prefer-spread": "error",
       "preserve-caught-error": "error",
       "symbol-description": "error",
+      "typescript/dot-notation": [
+        "error",
+        {
+          "allowKeywords": true,
+        },
+      ],
       "use-isnan": [
         "error",
         {
@@ -1358,29 +1792,7 @@ exports[`autoprefixer merge > autoprefixer--merge 1`] = `
     },
   },
   "skipped": {
-    "js-plugins": [
-      "perfectionist/sort-variable-declarations",
-      "perfectionist/sort-intersection-types",
-      "perfectionist/sort-import-attributes",
-      "perfectionist/sort-export-attributes",
-      "perfectionist/sort-heritage-clauses",
-      "perfectionist/sort-array-includes",
-      "perfectionist/sort-named-imports",
-      "perfectionist/sort-named-exports",
-      "perfectionist/sort-object-types",
-      "perfectionist/sort-union-types",
-      "perfectionist/sort-switch-case",
-      "perfectionist/sort-decorators",
-      "perfectionist/sort-interfaces",
-      "perfectionist/sort-jsx-props",
-      "perfectionist/sort-classes",
-      "perfectionist/sort-exports",
-      "perfectionist/sort-objects",
-      "perfectionist/sort-enums",
-      "perfectionist/sort-sets",
-      "perfectionist/sort-maps",
-      "prefer-let/prefer-let",
-    ],
+    "js-plugins": [],
     "not-implemented": [
       "n/no-deprecated-api",
       "n/no-extraneous-require",
@@ -1400,7 +1812,6 @@ exports[`autoprefixer merge > autoprefixer--merge 1`] = `
     "type-aware": [],
     "unsupported": [
       "camelcase",
-      "dot-notation",
       "no-dupe-args",
       "no-invalid-this",
       "no-octal",

@@ -13,9 +13,7 @@ exports[`overriding-config-merge > overriding-config-merge 1`] = `
     "plugins": [],
   },
   "skipped": {
-    "js-plugins": [
-      "regexp/no-lazy-ends",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [],
     "type-aware": [],
@@ -61,9 +59,7 @@ exports[`overriding-config-merge --type-aware > overriding-config-merge--type-aw
     "plugins": [],
   },
   "skipped": {
-    "js-plugins": [
-      "regexp/no-lazy-ends",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [],
     "type-aware": [],
@@ -87,9 +83,7 @@ exports[`overriding-config-merge merge > overriding-config-merge--merge 1`] = `
     "plugins": [],
   },
   "skipped": {
-    "js-plugins": [
-      "regexp/no-lazy-ends",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [],
     "type-aware": [],

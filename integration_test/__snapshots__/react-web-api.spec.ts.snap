@@ -15,6 +15,9 @@ exports[`react-web-api > react-web-api 1`] = `
         "files": [
           "**/*.{ts,tsx}",
         ],
+        "jsPlugins": [
+          "eslint-plugin-react-web-api",
+        ],
         "plugins": [
           "typescript",
         ],
@@ -78,6 +81,12 @@ exports[`react-web-api > react-web-api 1`] = `
           "no-useless-escape": "error",
           "no-with": "error",
           "preserve-caught-error": "error",
+          "react-web-api/no-leaked-event-listener": "error",
+          "react-web-api/no-leaked-fetch": "warn",
+          "react-web-api/no-leaked-intersection-observer": "warn",
+          "react-web-api/no-leaked-interval": "warn",
+          "react-web-api/no-leaked-resize-observer": "warn",
+          "react-web-api/no-leaked-timeout": "warn",
           "require-yield": "error",
           "typescript/ban-ts-comment": "error",
           "typescript/no-duplicate-enum-values": "error",
@@ -104,14 +113,7 @@ exports[`react-web-api > react-web-api 1`] = `
     "plugins": [],
   },
   "skipped": {
-    "js-plugins": [
-      "react-web-api/no-leaked-event-listener",
-      "react-web-api/no-leaked-fetch",
-      "react-web-api/no-leaked-intersection-observer",
-      "react-web-api/no-leaked-interval",
-      "react-web-api/no-leaked-resize-observer",
-      "react-web-api/no-leaked-timeout",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [
       "no-undef",
@@ -285,6 +287,9 @@ exports[`react-web-api --type-aware > react-web-api--type-aware 1`] = `
         "files": [
           "**/*.{ts,tsx}",
         ],
+        "jsPlugins": [
+          "eslint-plugin-react-web-api",
+        ],
         "plugins": [
           "typescript",
         ],
@@ -348,6 +353,12 @@ exports[`react-web-api --type-aware > react-web-api--type-aware 1`] = `
           "no-useless-escape": "error",
           "no-with": "error",
           "preserve-caught-error": "error",
+          "react-web-api/no-leaked-event-listener": "error",
+          "react-web-api/no-leaked-fetch": "warn",
+          "react-web-api/no-leaked-intersection-observer": "warn",
+          "react-web-api/no-leaked-interval": "warn",
+          "react-web-api/no-leaked-resize-observer": "warn",
+          "react-web-api/no-leaked-timeout": "warn",
           "require-yield": "error",
           "typescript/ban-ts-comment": "error",
           "typescript/no-duplicate-enum-values": "error",
@@ -374,14 +385,7 @@ exports[`react-web-api --type-aware > react-web-api--type-aware 1`] = `
     "plugins": [],
   },
   "skipped": {
-    "js-plugins": [
-      "react-web-api/no-leaked-event-listener",
-      "react-web-api/no-leaked-fetch",
-      "react-web-api/no-leaked-intersection-observer",
-      "react-web-api/no-leaked-interval",
-      "react-web-api/no-leaked-resize-observer",
-      "react-web-api/no-leaked-timeout",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [
       "no-undef",
@@ -420,6 +424,9 @@ exports[`react-web-api merge > react-web-api--merge 1`] = `
         "files": [
           "**/*.{ts,tsx}",
         ],
+        "jsPlugins": [
+          "eslint-plugin-react-web-api",
+        ],
         "plugins": [
           "typescript",
         ],
@@ -483,6 +490,12 @@ exports[`react-web-api merge > react-web-api--merge 1`] = `
           "no-useless-escape": "error",
           "no-with": "error",
           "preserve-caught-error": "error",
+          "react-web-api/no-leaked-event-listener": "error",
+          "react-web-api/no-leaked-fetch": "warn",
+          "react-web-api/no-leaked-intersection-observer": "warn",
+          "react-web-api/no-leaked-interval": "warn",
+          "react-web-api/no-leaked-resize-observer": "warn",
+          "react-web-api/no-leaked-timeout": "warn",
           "require-yield": "error",
           "typescript/ban-ts-comment": "error",
           "typescript/no-duplicate-enum-values": "error",
@@ -508,14 +521,7 @@ exports[`react-web-api merge > react-web-api--merge 1`] = `
     ],
   },
   "skipped": {
-    "js-plugins": [
-      "react-web-api/no-leaked-event-listener",
-      "react-web-api/no-leaked-fetch",
-      "react-web-api/no-leaked-intersection-observer",
-      "react-web-api/no-leaked-interval",
-      "react-web-api/no-leaked-resize-observer",
-      "react-web-api/no-leaked-timeout",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [
       "no-undef",

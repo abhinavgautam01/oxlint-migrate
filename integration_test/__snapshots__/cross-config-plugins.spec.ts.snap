@@ -10,13 +10,17 @@ exports[`cross-config-plugins > cross-config-plugins 1`] = `
     "env": {
       "builtin": true,
     },
+    "jsPlugins": [
+      "@e18e/eslint-plugin",
+    ],
     "plugins": [],
+    "rules": {
+      "e18e/prefer-array-at": "error",
+      "e18e/prefer-includes": "warn",
+    },
   },
   "skipped": {
-    "js-plugins": [
-      "e18e/prefer-array-at",
-      "e18e/prefer-includes",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [],
     "type-aware": [],
@@ -66,13 +70,17 @@ exports[`cross-config-plugins --type-aware > cross-config-plugins--type-aware 1`
     "env": {
       "builtin": true,
     },
+    "jsPlugins": [
+      "@e18e/eslint-plugin",
+    ],
     "plugins": [],
+    "rules": {
+      "e18e/prefer-array-at": "error",
+      "e18e/prefer-includes": "warn",
+    },
   },
   "skipped": {
-    "js-plugins": [
-      "e18e/prefer-array-at",
-      "e18e/prefer-includes",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [],
     "type-aware": [],
@@ -93,13 +101,17 @@ exports[`cross-config-plugins merge > cross-config-plugins--merge 1`] = `
     "env": {
       "builtin": true,
     },
+    "jsPlugins": [
+      "@e18e/eslint-plugin",
+    ],
     "plugins": [],
+    "rules": {
+      "e18e/prefer-array-at": "error",
+      "e18e/prefer-includes": "warn",
+    },
   },
   "skipped": {
-    "js-plugins": [
-      "e18e/prefer-array-at",
-      "e18e/prefer-includes",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [],
     "type-aware": [],

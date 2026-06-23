@@ -43,7 +43,7 @@ const runMigrateWithStderr = (
 };
 
 describe('oxlint-migrate CLI defaults', () => {
-  it('enables --js-plugins by default but not --type-aware', () => {
+  it('enables --js-plugins and --type-aware by default', () => {
     const cwd = process.cwd();
     const tempDir = mkdtempSync(path.join(cwd, '.tmp-oxlint-migrate-cli-'));
     const configPath = path.join(tempDir, 'eslint.config.mjs');
@@ -69,20 +69,21 @@ describe('oxlint-migrate CLI defaults', () => {
       ]);
 
       const output = JSON.parse(readFileSync(outputPath, 'utf8'));
-      expect(
-        output.rules['@typescript-eslint/no-floating-promises']
-      ).toBeUndefined();
+      expect(output.rules['typescript/no-floating-promises']).toStrictEqual(
+        'error'
+      );
       expect(output.rules['regexp/no-lazy-ends']).toStrictEqual([
         'error',
         { ignorePartial: false },
       ]);
       expect(output.jsPlugins).toContain('eslint-plugin-regexp');
+      expect(output.options.typeAware).toBe(true);
     } finally {
       rmSync(tempDir, { recursive: true, force: true });
     }
   });
 
-  it('can disable default behavior with --js-plugins=false', () => {
+  it('can disable default behavior with --js-plugins=false and --type-aware=false', () => {
     const cwd = process.cwd();
     const tempDir = mkdtempSync(path.join(cwd, '.tmp-oxlint-migrate-cli-'));
     const configPath = path.join(tempDir, 'eslint.config.mjs');
@@ -106,6 +107,7 @@ describe('oxlint-migrate CLI defaults', () => {
         '--output-file',
         path.relative(cwd, outputPath),
         '--js-plugins=false',
+        '--type-aware=false',
       ]);
 
       const output = JSON.parse(readFileSync(outputPath, 'utf8'));
@@ -116,7 +118,7 @@ describe('oxlint-migrate CLI defaults', () => {
     }
   });
 
-  it('can enable type-aware rules with --type-aware', () => {
+  it('can disable type-aware behavior with --type-aware=false', () => {
     const cwd = process.cwd();
     const tempDir = mkdtempSync(path.join(cwd, '.tmp-oxlint-migrate-cli-'));
     const configPath = path.join(tempDir, 'eslint.config.mjs');
@@ -139,13 +141,13 @@ describe('oxlint-migrate CLI defaults', () => {
         path.relative(cwd, configPath),
         '--output-file',
         path.relative(cwd, outputPath),
-        '--type-aware',
+        '--type-aware=false',
       ]);
 
       const output = JSON.parse(readFileSync(outputPath, 'utf8'));
-      expect(output.rules['typescript/no-floating-promises']).toStrictEqual(
-        'error'
-      );
+      expect(
+        output.rules?.['typescript/no-floating-promises']
+      ).toBeUndefined();
       // JS Plugins should still be included by default
       expect(output.rules['regexp/no-lazy-ends']).toStrictEqual([
         'error',
@@ -216,7 +218,7 @@ describe('--type-aware baseUrl warning', () => {
       );
 
       const { stderr } = runMigrateWithStderr(
-        ['eslint.config.mjs', '--output-file', 'out.json'],
+        ['eslint.config.mjs', '--output-file', 'out.json', '--type-aware=false'],
         { cwd: tempDir }
       );
 

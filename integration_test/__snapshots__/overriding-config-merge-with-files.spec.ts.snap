@@ -10,12 +10,36 @@ exports[`overriding-config-merge-with-files > overriding-config-merge-with-files
     "env": {
       "builtin": true,
     },
+    "jsPlugins": [
+      "eslint-plugin-regexp",
+    ],
+    "overrides": [
+      {
+        "files": [
+          "**/*.js",
+        ],
+        "jsPlugins": [
+          "eslint-plugin-regexp",
+        ],
+        "rules": {
+          "regexp/no-lazy-ends": [
+            "off",
+          ],
+        },
+      },
+    ],
     "plugins": [],
+    "rules": {
+      "regexp/no-lazy-ends": [
+        "error",
+        {
+          "ignorePartial": false,
+        },
+      ],
+    },
   },
   "skipped": {
-    "js-plugins": [
-      "regexp/no-lazy-ends",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [],
     "type-aware": [],
@@ -84,12 +108,36 @@ exports[`overriding-config-merge-with-files --type-aware > overriding-config-mer
     "env": {
       "builtin": true,
     },
+    "jsPlugins": [
+      "eslint-plugin-regexp",
+    ],
+    "overrides": [
+      {
+        "files": [
+          "**/*.js",
+        ],
+        "jsPlugins": [
+          "eslint-plugin-regexp",
+        ],
+        "rules": {
+          "regexp/no-lazy-ends": [
+            "off",
+          ],
+        },
+      },
+    ],
     "plugins": [],
+    "rules": {
+      "regexp/no-lazy-ends": [
+        "error",
+        {
+          "ignorePartial": false,
+        },
+      ],
+    },
   },
   "skipped": {
-    "js-plugins": [
-      "regexp/no-lazy-ends",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [],
     "type-aware": [],
@@ -110,12 +158,36 @@ exports[`overriding-config-merge-with-files merge > overriding-config-merge-with
     "env": {
       "builtin": true,
     },
+    "jsPlugins": [
+      "eslint-plugin-regexp",
+    ],
+    "overrides": [
+      {
+        "files": [
+          "**/*.js",
+        ],
+        "jsPlugins": [
+          "eslint-plugin-regexp",
+        ],
+        "rules": {
+          "regexp/no-lazy-ends": [
+            "off",
+          ],
+        },
+      },
+    ],
     "plugins": [],
+    "rules": {
+      "regexp/no-lazy-ends": [
+        "error",
+        {
+          "ignorePartial": false,
+        },
+      ],
+    },
   },
   "skipped": {
-    "js-plugins": [
-      "regexp/no-lazy-ends",
-    ],
+    "js-plugins": [],
     "not-implemented": [],
     "nursery": [],
     "type-aware": [],

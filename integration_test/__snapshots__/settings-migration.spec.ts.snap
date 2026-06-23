@@ -27,6 +27,9 @@ exports[`settings-migration > settings-migration 1`] = `
         },
         "polymorphicPropName": "as",
       },
+      "my-custom-plugin": {
+        "someOption": "value",
+      },
       "next": {
         "rootDir": "apps/web/",
       },
@@ -64,8 +67,7 @@ exports[`settings-migration > settings-migration 1`] = `
   },
   "warnings": [
     "Settings not migrated (not supported by oxlint):
-\`import/resolver\`
-\`my-custom-plugin\`",
+\`import/resolver\`",
   ],
 }
 `;
@@ -169,6 +171,9 @@ exports[`settings-migration --type-aware > settings-migration--type-aware 1`] = 
         },
         "polymorphicPropName": "as",
       },
+      "my-custom-plugin": {
+        "someOption": "value",
+      },
       "next": {
         "rootDir": "apps/web/",
       },
@@ -206,8 +211,7 @@ exports[`settings-migration --type-aware > settings-migration--type-aware 1`] = 
   },
   "warnings": [
     "Settings not migrated (not supported by oxlint):
-\`import/resolver\`
-\`my-custom-plugin\`",
+\`import/resolver\`",
   ],
 }
 `;
@@ -240,6 +244,9 @@ exports[`settings-migration merge > settings-migration--merge 1`] = `
         },
         "polymorphicPropName": "as",
       },
+      "my-custom-plugin": {
+        "someOption": "value",
+      },
       "next": {
         "rootDir": "apps/web/",
       },
@@ -277,8 +284,7 @@ exports[`settings-migration merge > settings-migration--merge 1`] = `
   },
   "warnings": [
     "Settings not migrated (not supported by oxlint):
-\`import/resolver\`
-\`my-custom-plugin\`",
+\`import/resolver\`",
   ],
 }
 `;

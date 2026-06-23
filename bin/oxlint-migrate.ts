@@ -129,8 +129,9 @@ program
     'Search in the project files for eslint comments and replaces them with oxlint. Some eslint comments are not supported and will be reported.'
   )
   .option(
-    '--type-aware',
-    'Includes supported type-aware rules. Needs the same flag in `oxlint` or the `typeAware` config option to enable it.'
+    '--type-aware [bool]',
+    'Includes supported type-aware rules. Needs the same flag in `oxlint` or the `typeAware` config option to enable it. Enabled by default; pass `--type-aware=false` to disable.',
+    true
   )
   .option(
     '--js-plugins [bool]',
@@ -152,9 +153,7 @@ program
       reporter,
       merge: !!cliOptions.merge,
       withNursery: !!cliOptions.withNursery,
-      // TODO: Once the `typeAware` config option is added in oxlintrc.json, we can make
-      // this default to true like `--js-plugins`.
-      typeAware: !!cliOptions.typeAware,
+      typeAware: parseCliBoolean(cliOptions.typeAware),
       jsPlugins,
     };
 
